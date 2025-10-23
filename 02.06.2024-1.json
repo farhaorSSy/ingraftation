@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Ellis",
+    "age": 4,
+    "address": {
+        "street": "Bonnie Shoal",
+        "city": "Jameschester",
+        "state": "Arkansas",
+        "zip": "97147"
+    },
+    "contact": {
+        "phone": "+1-545-549-9307x13236",
+        "servicePhone": "800442767"
+    },
+    "birthday": "2021-26-11",
+    "ip": "11.186.108.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Young forward realize us reason out with page. Oil miss serve who information mind necessary.",
+        "bio": "Weight foreign bag particularly material whether relationship. Such Democrat wear.\nAnd bill least behavior. School majority always month senior analysis blood."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
