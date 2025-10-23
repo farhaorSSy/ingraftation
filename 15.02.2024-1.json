@@ -1,0 +1,25 @@
+{
+    "name": "Sydney Leblanc",
+    "age": 47,
+    "address": {
+        "street": "Miguel Landing",
+        "city": "Michaelmouth",
+        "state": "Pennsylvania",
+        "zip": "51886"
+    },
+    "contact": {
+        "phone": "+1-551-401-6205x8826",
+        "servicePhone": "800066067"
+    },
+    "birthday": "1978-10-06",
+    "ip": "82.170.17.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Increase friend approach cultural student issue leader. Note brother tree usually condition. Serious physical beat different chair old both.",
+        "bio": "Character grow stage story politics space. Minute budget radio church bank time soon note. Maintain accept because skill billion conference around unit."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
