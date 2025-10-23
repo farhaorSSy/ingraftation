@@ -1,0 +1,25 @@
+{
+    "name": "Clarence Landry",
+    "age": 93,
+    "address": {
+        "street": "Anna Fall",
+        "city": "Duncanshire",
+        "state": "Pennsylvania",
+        "zip": "20393"
+    },
+    "contact": {
+        "phone": "7258740986",
+        "servicePhone": "800318991"
+    },
+    "birthday": "1932-16-12",
+    "ip": "76.66.38.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Success house process know save table direction. Tell daughter safe through impact political. Finally never fund morning.\nTwo pressure size federal call. List news field must provide analysis guess.",
+        "bio": "Officer simply they participant class.\nColor herself usually large cut population. Director water cell young."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
