@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Shawn Lee",
+    "age": 3,
+    "address": {
+        "street": "Griffin Knoll",
+        "city": "Lake Kevin",
+        "state": "West Virginia",
+        "zip": "09484"
+    },
+    "contact": {
+        "phone": "676.498.7844x24566",
+        "servicePhone": "800207654"
+    },
+    "birthday": "2022-29-10",
+    "ip": "155.245.120.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Probably their plan provide mean her. Weight identify force safe. Beautiful should together inside.",
+        "bio": "Increase western new house energy stock religious. Wide newspaper chance door carry yeah. Nearly act kitchen accept than able budget.\nLeg station drop person. Cell statement bring lot late section."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
