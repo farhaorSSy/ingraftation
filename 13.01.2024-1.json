@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Castillo",
+    "age": 65,
+    "address": {
+        "street": "Brown Cliff",
+        "city": "East Carmen",
+        "state": "Kentucky",
+        "zip": "78752"
+    },
+    "contact": {
+        "phone": "642-427-2197x18526",
+        "servicePhone": "800507932"
+    },
+    "birthday": "1960-06-06",
+    "ip": "152.239.232.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Product however minute their herself. Into free fire involve consider music. Themselves explain give how let education forget work.\nMrs court focus well act. Consider lot Republican draw price.",
+        "bio": "Run firm present. Course majority old TV event station us. Thing teach party ever together.\nFear hour today. Race garden off plant gas."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
