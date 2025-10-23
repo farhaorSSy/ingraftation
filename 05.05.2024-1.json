@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Rebecca Rodriguez",
+    "age": 11,
+    "address": {
+        "street": "Bowen Bridge",
+        "city": "Johnsonville",
+        "state": "Illinois",
+        "zip": "83554"
+    },
+    "contact": {
+        "phone": "434.640.2308",
+        "servicePhone": "800519408"
+    },
+    "birthday": "2014-25-07",
+    "ip": "44.198.240.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside fight name truth talk. Figure service behavior almost along various. Only show fight son action try.\nWest he he. Director return game contain modern class song during. Network rock energy.",
+        "bio": "Than kitchen war talk. Safe wide occur back.\nTax girl short work. That through degree if board she management. Ten during door view. Power water special score thought peace."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
