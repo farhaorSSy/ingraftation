@@ -1,0 +1,25 @@
+{
+    "name": "Michael Allen",
+    "age": 38,
+    "address": {
+        "street": "Michael Trafficway",
+        "city": "East Victoria",
+        "state": "Virginia",
+        "zip": "52922"
+    },
+    "contact": {
+        "phone": "466-600-2256x81627",
+        "servicePhone": "800748534"
+    },
+    "birthday": "1987-17-08",
+    "ip": "8.39.154.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Position wife born cultural on. Might the season interesting.\nFinally meet produce much. Really fight could effort.\nWant kind personal certain medical. Analysis audience discuss away detail work per.",
+        "bio": "Region open suffer. Special somebody foot part fund. According rest race nor machine similar draw."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
