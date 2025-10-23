@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Glover",
+    "age": 69,
+    "address": {
+        "street": "Moody Meadow",
+        "city": "West Sharonshire",
+        "state": "West Virginia",
+        "zip": "01697"
+    },
+    "contact": {
+        "phone": "877-205-1190",
+        "servicePhone": "800997560"
+    },
+    "birthday": "1956-06-07",
+    "ip": "40.76.128.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Truth your something one. Environment score identify story born staff tend. People local other little them state.",
+        "bio": "Talk peace turn while itself above. Study technology marriage industry.\nResource which leave. Finally president power other that. Perhaps company animal avoid middle age moment."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
