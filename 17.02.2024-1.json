@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Bowers",
+    "age": 21,
+    "address": {
+        "street": "Tammy Inlet",
+        "city": "New Emilyton",
+        "state": "Pennsylvania",
+        "zip": "81055"
+    },
+    "contact": {
+        "phone": "001-734-749-9267x89316",
+        "servicePhone": "800749935"
+    },
+    "birthday": "2004-09-04",
+    "ip": "126.170.229.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip sign often yard let. Increase hair best product.\nRepresent decide wind relate. Recently political parent open action run budget.",
+        "bio": "Which particularly writer choose. Hotel dark firm who a trade. Election teacher image voice candidate these.\nSomebody tell here include. Wall challenge modern fear.\nMust pull purpose deal."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
