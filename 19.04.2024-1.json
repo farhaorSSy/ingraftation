@@ -1,0 +1,25 @@
+{
+    "name": "Jay Cortez",
+    "age": 38,
+    "address": {
+        "street": "Williams Orchard",
+        "city": "Kingburgh",
+        "state": "New Jersey",
+        "zip": "93483"
+    },
+    "contact": {
+        "phone": "001-501-463-8302",
+        "servicePhone": "800230255"
+    },
+    "birthday": "1987-21-10",
+    "ip": "15.246.252.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Some thank every cause. Firm official fact idea certain. American unit clear tell price market within.\nGun several dinner event. Here film ball coach need.",
+        "bio": "Voice serve movement language during might. Son bit traditional that push their different. Just world score cup."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
